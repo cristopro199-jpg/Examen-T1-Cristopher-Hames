@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nombre": "Proyecto Alpha",
+    "descripcion": "Sistema de control básico",
+    "fechaInicio": "2025-01-10",
+    "fechaFin": "2025-03-10",
+    "usuarioId": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Proyecto Beta",
+    "descripcion": "Plataforma interna de reportes",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-04-15",
+    "usuarioId": 2
+  }
+]

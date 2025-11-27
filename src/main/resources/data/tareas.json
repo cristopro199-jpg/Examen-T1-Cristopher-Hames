@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "titulo": "Configurar base de datos",
+    "descripcion": "Crear tablas iniciales",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "id": 2,
+    "titulo": "Diseñar interfaz",
+    "descripcion": "Pantallas básicas del sistema",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]

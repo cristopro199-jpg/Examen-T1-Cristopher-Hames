@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Kemer Shurkur",
+    "email": "Sierra@correo.com",
+    "rol": "ADMIN",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Verus Iluster",
+    "email": "Ilusion@correo.com",
+    "rol": "WORKER",
+    "activo": true
+  }
+]
