@@ -38,7 +38,7 @@ class UsuarioServiceTest {
 
     @Test
     void buscarPorId_Exitoso() {
-        Usuario usuario = new Usuario(1L, "Markus", "Electricidad@correo.com", "ADMIN", true);
+        Usuario usuario = new Usuario(1L, "Arthur", "ARTHUR@correo.com", "ADMIN", true);
 
         when(usuarioRepository.findById(1L)).thenReturn(Optional.of(usuario));
 
@@ -50,12 +50,12 @@ class UsuarioServiceTest {
 
     @Test
     void crear_Exitoso() {
-        Usuario usuario = new Usuario(null, "Markus", "Electricidad@correo.com", "ADMIN", true);
+        Usuario usuario = new Usuario(null, "Arthur", "ARTHUR@correo.com", "ADMIN", true);
 
         when(usuarioRepository.existsByEmail("Electricidad@correo.com")).thenReturn(false);
 
         when(usuarioRepository.save(usuario))
-                .thenReturn(new Usuario(1L, "Markus", "Electricidad@correo.com", "ADMIN", true));
+                .thenReturn(new Usuario(1L, "Arthur", "ARTHUR@correo.com", "ADMIN", true));
 
         var creado = usuarioService.crear(usuario);
 
